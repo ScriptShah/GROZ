@@ -7,8 +7,8 @@
 /* Mobile showroom scale: give the garments room to read on narrow screens. */
 @media(max-width:600px){
   .experience{padding-top:38px}
-  .experience-rack .scene-stage{height:430px;margin-left:-30%;margin-right:-30%;margin-top:0}
-  .experience-orbit .scene-stage,.experience-lineup .scene-stage{height:440px;margin:18px -18% 0}
+  .experience-rack .scene-stage{height:500px;margin-left:-38%;margin-right:-38%;margin-top:0}
+  .experience-orbit .scene-stage,.experience-lineup .scene-stage{height:500px;margin:18px -28% 0}
   .garment-scene{inset:-15px 0 -15px}
   .experience-rack .scene-prev{left:13%}.experience-rack .scene-next{right:13%}
   .experience h1{font-size:52px;margin-top:24px}
