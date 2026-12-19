@@ -4,5 +4,22 @@
 @media(max-width:600px){header{height:66px}nav{top:66px}.showroom-nav{height:49px;padding:0 5%}.showroom-nav>span{display:none}.showroom-nav>div{gap:26px}.showroom-nav a{font-size:8px;letter-spacing:1px}.showroom-nav>button{padding:10px}.experience{padding:29px 4% 0;scroll-margin-top:48px}.scene-heading .eyebrow{font-size:7px;letter-spacing:2.3px}.scene-heading h2{font-size:40px;letter-spacing:-1.8px;margin-top:17px}.experience-rack .scene-stage{height:320px;margin-top:-6px;margin-left:-20%;margin-right:-20%;}.experience-rack .scene-prev{left:17%}.experience-rack .scene-next{right:17%}.experience h1{font-size:43px;letter-spacing:-2px;margin-top:20px;margin-bottom:17px}.scene-caption{font-size:10px;gap:4px;margin-top:0}.scene-caption>span{font-size:9px}.experience-rack .scene-caption{margin-top:-8px;padding:10px 14px}.pill-button{font-size:7px;padding:10px 17px;letter-spacing:1.2px}.scene-footer{padding:28px 1% 20px;margin-top:15px;font-size:7px;letter-spacing:1px}.scene-footer>span:nth-child(2){display:none}.scene-footer .dots{gap:7px}.chapter-divider{padding:18px 5%}.chapter-divider>span:last-child{display:none}.chapter-divider>span{font-size:6px}.chapter-divider a{font-size:8px}.experience-orbit,.experience-lineup{padding-top:40px}.experience-orbit .scene-stage,.experience-lineup .scene-stage{height:330px;margin:10px -13% 0}.scene-prev{left:12%}.scene-next{right:12%}.scene-prev,.scene-next{width:32px;height:32px}.experience-orbit .pill-button,.experience-lineup .pill-button{margin-top:15px}.section-heading h2{font-size:33px;letter-spacing:-1.4px}.product-image.cutout-card img{padding:17px}.viewer-bar{padding:16px 5%}.viewer-bar>span{max-width:160px;font-size:6px;line-height:1.6;text-align:center}.viewer-bar .logo{font-size:28px}.viewer-bar .round{width:30px;height:30px}.viewer-layout{display:flex;flex-direction:column;min-height:0}.viewer-stage{height:420px;min-height:420px}.viewer-stage>.garment-scene{inset:-12px 0 66px}.viewer-tools{bottom:18px}.viewer-info{padding:12px 7% 40px;text-align:center}.viewer-info h2{font-size:30px;margin:12px 0}.viewer-price{font-size:14px;margin:10px 0}.viewer-description{margin:15px auto 25px;font-size:11px;max-width:none}.viewer-info fieldset{margin:20px auto;max-width:360px}.viewer-info legend{font-size:8px}.colour-options,.size-options{justify-content:center}.size-options button{min-width:48px}.viewer-info .dark-button{max-width:360px;margin:25px auto 0}.render-note{margin:23px auto 0;max-width:260px;font-size:8px}.viewer-info .eyebrow{font-size:7px}.colour-options button{font-size:8px}.story h2{font-size:48px}.product-overlay{animation:fade .25s}.scene-fallback img{max-height:230px}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.scene-loading>span{animation:none}}
 
+/* Mobile showroom scale: give the garments room to read on narrow screens. */
+@media(max-width:600px){
+  .experience{padding-top:38px}
+  .experience-rack .scene-stage{height:430px;margin-left:-30%;margin-right:-30%;margin-top:0}
+  .experience-orbit .scene-stage,.experience-lineup .scene-stage{height:440px;margin:18px -18% 0}
+  .garment-scene{inset:-15px 0 -15px}
+  .experience-rack .scene-prev{left:13%}.experience-rack .scene-next{right:13%}
+  .experience h1{font-size:52px;margin-top:24px}
+  .scene-caption{font-size:12px}.scene-caption>span{font-size:10px}
+  .experience-rack .scene-caption{padding:12px 17px}
+  .scene-footer{padding-top:32px;padding-bottom:25px}
+  .scene-heading h2{font-size:45px}
+  .product-image.cutout-card img{padding:11px}
+  .viewer-stage{height:520px;min-height:520px}
+  .viewer-stage>.garment-scene{inset:-25px 0 62px}
+}
+
 /* Shorter, responsive transitions. */
 .reveal{transition-duration:.42s}.product-overlay{animation-duration:.24s}.pill-button,.showroom-nav a{transition-duration:.16s}
