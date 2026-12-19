@@ -54,7 +54,7 @@ export default function GarmentScene({items,mode='rack',index=0,onChange,onSelec
     let x=0,y=0,z=0,ry=0,scale=1;
     const float=reduced||!s.spin?0:Math.sin(t*.0007+i*.8)*.035;
     if(mode==='rack'){
-     x=(i-(count-1)/2)*2.5;z=0;
+     x=(i-(count-1)/2)*2.5;z=0;scale=mobile?1.42:1;
      const face=hover>=0?hover:s.index;ry=i===face?-.06:(i<face?.9:-.9);
      if(mobile){x=(i-s.index)*2.5;}
      y=1.95+x*x*.00675-1.95;
